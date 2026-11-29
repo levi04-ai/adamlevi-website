@@ -951,9 +951,9 @@
             }
         });
 
-        // רצף הפרקים — בלי הבונוס, כדי שהקליפ לא יתנגן אוטומטית אחרי הפינאלה
+        // רצף הפרקים: עונה 1 ואחריה עונה 2 (וכל פרק חדש שנוסף לגריד של עונה 2), בלי הבונוס
         const episodes = cards
-            .filter(c => c.dataset.yt && !c.classList.contains('bonus') && !c.classList.contains('s2'))
+            .filter(c => c.dataset.yt && !c.classList.contains('bonus'))
             .map(c => ({
                 id: c.dataset.yt,
                 title: c.dataset.title || '',
