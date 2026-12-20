@@ -1,6 +1,12 @@
 {
   "redirects": [
-    { "source": "/lecture", "destination": "/webinar/", "permanent": false },
-    { "source": "/lecture/", "destination": "/webinar/", "permanent": false }
+    { "source": "/lecture", "destination": "/work/org/", "permanent": false },
+    { "source": "/lecture/", "destination": "/work/org/", "permanent": false },
+    { "source": "/webinar", "destination": "/work/org/", "permanent": false },
+    { "source": "/webinar/", "destination": "/work/org/", "permanent": false },
+    { "source": "/workshop", "destination": "/work/org/", "permanent": false },
+    { "source": "/workshop/", "destination": "/work/org/", "permanent": false },
+    { "source": "/work/open", "destination": "/work/org/", "permanent": false },
+    { "source": "/work/open/", "destination": "/work/org/", "permanent": false }
   ]
 }
