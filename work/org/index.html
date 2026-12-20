@@ -98,7 +98,15 @@
   .dcard{max-width:46rem;margin:0 auto;overflow:hidden}
   .dcard.flag{background:var(--cream-2)}
   .dthumb{width:100%;height:260px;object-fit:cover;display:block;border-bottom:var(--border)}
-  .wrap.detail .dcard + .dcard{margin-top:2.6rem}
+  .wrap.detail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem;align-items:stretch}
+  .wrap.detail .dcard{max-width:none;margin:0;display:flex;flex-direction:column}
+  .wrap.detail .dthumb{height:180px !important;aspect-ratio:auto !important}
+  .wrap.detail .dbody{flex:1;padding:1.2rem 1.2rem 1.4rem;gap:.7rem}
+  .wrap.detail .dbody h2{font-size:1.35rem;line-height:1.25}
+  .wrap.detail .dbody p{font-size:.98rem}
+  .wrap.detail .dbody ul{font-size:.92rem}
+  .wrap.detail .dbody .btn{margin-top:auto;font-size:1rem;padding:.7rem 1.3rem}
+  @media (max-width:900px){.wrap.detail{grid-template-columns:1fr;max-width:34rem}}
   .dbody{padding:1.5rem 1.8rem 1.8rem;display:flex;flex-direction:column;gap:.9rem}
   .dbody .kind{display:inline-block;font-size:.95rem;font-weight:900;color:var(--ink);background:var(--yellow);border:2px solid var(--ink);border-radius:999px;padding:.15em .9em;margin-bottom:.2rem;align-self:flex-start;width:fit-content}
   .dbody h2{font-size:1.9rem}
